@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nexa - Apps & Videos</title>
+
+    <style>
+        body {
+            font-family: Georgia, cursive;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background: linear-gradient(red, orange, yellow);
+        }
+
+        h1 {
+            color: #333;
+            border-bottom: 2px solid #007AFF;
+            padding-bottom: 10px;
+        }
+
+        h2 {
+            color: #333;
+        }
+
+        p {
+            line-height: 1.6;
+            color: #666;
+        }
+
+        .highlight {
+            background-color: #ffffcc;
+            padding: 2px 6px;
+            border-radius: 3px;
+        }
+
+        button,
+        .download-btn {
+            background: black;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 10px;
+            font-size: 18px;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .download-btn:hover {
+            background: #333;
+        }
+
+        img {
+            margin-top: 20px;
+            border-radius: 15px;
+        }
+
+        iframe {
+            width: 100%;
+            max-width: 700px;
+            height: 400px;
+            margin-top: 15px;
+            border-radius: 15px;
+            border: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Welcome to Nexa</h1>
+
+    <p>
+        Hello! My name is
+        <span class="highlight">Amen</span>.
+    </p>
+
+    <button onclick="sayHello()">Click Me</button>
+
+    <br><br>
+
+    <img
+        src="https://www.w3schools.com/html/img_girl.jpg"
+        alt="My Picture"
+        width="300"
+    >
+
+    <h2>There is apps of:</h2>
+
+    <ul>
+        <li>Sport</li>
+        <li>Movies</li>
+        <li>Live TV</li>
+    </ul>
+
+
+    <!-- APK DOWNLOAD -->
+    <h2>Download App</h2>
+
+    <p>Download Amen 90 APK:</p>
+
+    <a
+        class="download-btn"
+        href="Amen-90.apk"
+        download="Amen-90.apk">
+        📱 Download Amen-90 APK
+    </a>
+
+
+    <!-- YOUTUBE VIDEO -->
+    <h2>My YouTube Video</h2>
+
+    <iframe
+        src="https://www.youtube.com/embed/_-CBZ2owjTk"
+        title="My YouTube Video"
+        allowfullscreen>
+    </iframe>
+
+
+    <script>
+        function sayHello() {
+            alert("Hello Welcome");
+        }
+    </script>
+
+</body>
+
+</html>
